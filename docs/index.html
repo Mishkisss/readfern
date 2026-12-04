@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paperlight Reader — Support</title>
+<meta name="description" content="Paperlight Reader turns any article into a calm, clutter-free reading view. Support, setup and privacy.">
+<style>
+  :root {
+    --bg: #f7f8fa; --card: #ffffff; --ink: #1a1d21; --muted: #6b7280;
+    --line: #e5e7eb; --accent: #1d4ed8; --accent-soft: #eff4ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 40px 22px 72px; }
+  header { display: flex; align-items: center; gap: 16px; margin-bottom: 8px; }
+  header img { width: 64px; height: 64px; border-radius: 14px; }
+  h1 { font-size: 30px; margin: 0; letter-spacing: -0.02em; }
+  .tagline { color: var(--muted); margin: 0 0 30px; font-size: 17px; }
+  h2 { font-size: 21px; margin: 40px 0 12px; letter-spacing: -0.01em; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 22px 24px; margin: 16px 0;
+  }
+  .card h3 { margin: 0 0 8px; font-size: 16px; }
+  .card p:last-child { margin-bottom: 0; }
+  ul { padding-left: 20px; margin: 10px 0; }
+  li { margin-bottom: 7px; }
+  kbd {
+    background: var(--accent-soft); border: 1px solid var(--line);
+    border-bottom-width: 2px; border-radius: 5px;
+    padding: 1px 7px; font-family: ui-monospace, Menlo, Consolas, monospace;
+    font-size: 13px;
+  }
+  .note {
+    background: var(--accent-soft); border-left: 3px solid var(--accent);
+    padding: 14px 18px; border-radius: 0 10px 10px 0; margin: 18px 0;
+  }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); }
+  th { background: var(--accent-soft); font-weight: 600; }
+  code {
+    background: var(--accent-soft); padding: 1px 6px;
+    border-radius: 5px; font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13.5px;
+  }
+  footer {
+    margin-top: 48px; padding-top: 22px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <img src="icon128.png" alt="Paperlight Reader icon">
+    <h1>Paperlight Reader</h1>
+  </header>
+  <p class="tagline">Turn any article into a calm, clutter-free reading view — without ads, sidebars or pop-ups.</p>
+
+  <div class="note">
+    <strong>Your reading never leaves your device.</strong>
+    Paperlight makes no network requests of any kind: no analytics, no tracking,
+    no accounts. See the <a href="privacy.html">Privacy Policy</a>.
+  </div>
+
+  <h2>How to use it</h2>
+  <div class="card">
+    <ul>
+      <li>Open any article or blog post.</li>
+      <li>Click the <strong>Paperlight</strong> icon in the toolbar, or press <kbd>Alt</kbd> + <kbd>R</kbd>.</li>
+      <li>Or right-click the page and choose <strong>Open in Reader View</strong>.</li>
+      <li>Press <kbd>Esc</kbd> — or the ✕ button — to return to the original page.</li>
+    </ul>
+    <p>Your scroll position, form input and page state are preserved while you read, so closing the reader puts you back exactly where you were.</p>
+  </div>
+
+  <h2>Settings</h2>
+  <div class="card">
+    <table>
+      <tr><th>Control</th><th>What it does</th></tr>
+      <tr><td>Light / Sepia / Dark</td><td>Reading theme</td></tr>
+      <tr><td>A− / A+</td><td>Text size (14–26 px)</td></tr>
+      <tr><td>Sans / Serif / Mono</td><td>Typeface</td></tr>
+      <tr><td>− / +</td><td>Column width — narrow, normal or wide</td></tr>
+      <tr><td>▶ Listen</td><td>Read the article aloud using your browser's built-in voice</td></tr>
+    </table>
+    <p>Settings are saved automatically and applied the next time you open the reader.</p>
+  </div>
+
+  <h2>Troubleshooting</h2>
+
+  <div class="card">
+    <h3>“This page does not contain enough article text”</h3>
+    <p>Reader view works on pages with a clear body of text — articles, blog posts, documentation. It will not open on home pages, search results, dashboards or login screens, because there is no article to extract. Try a specific article instead.</p>
+  </div>
+
+  <div class="card">
+    <h3>Nothing happens when I click the icon</h3>
+    <p>Some browser pages cannot be extended — for example <code>chrome://</code>, <code>opera://</code>, the extensions store, or the start page. Open a normal website and try again.</p>
+  </div>
+
+  <div class="card">
+    <h3>The page looks broken inside the reader</h3>
+    <p>Extraction quality depends on how the site is marked up. If a page renders poorly, it is a limitation of that particular site's structure — closing the reader restores the original page unchanged. Report the URL so it can be investigated.</p>
+  </div>
+
+  <div class="card">
+    <h3>The toolbar is covering content</h3>
+    <p>The toolbar sticks to the top of the reader while you scroll. It collapses in height on narrow windows.</p>
+  </div>
+
+  <h2>Report a problem</h2>
+  <div class="card">
+    <p>Please include the <strong>browser and its version</strong>, the <strong>URL of the affected page</strong>, and what you expected to happen. Reports are handled through the project issue tracker:</p>
+    <p><a href="https://github.com/Mishkisss/paperlight-reader/issues">github.com/Mishkisss/paperlight-reader/issues</a></p>
+  </div>
+
+  <footer>
+    Paperlight Reader is an independent extension and is not affiliated with, endorsed by or sponsored by Opera, Google, Microsoft or Mozilla.
+    Text extraction is powered by <a href="https://github.com/mozilla/readability">Mozilla's Readability</a>, licensed under Apache 2.0.
+    <br><a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+</div>
+</body>
+</html>

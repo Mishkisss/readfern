@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Paperlight Reader</title>
+<meta name="description" content="Privacy Policy for Paperlight Reader. This extension collects no data and makes no network requests.">
+<style>
+  :root {
+    --bg: #f7f8fa; --card: #ffffff; --ink: #1a1d21; --muted: #6b7280;
+    --line: #e5e7eb; --accent: #1d4ed8; --accent-soft: #eff4ff;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65; -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+  h1 { font-size: 30px; margin: 0 0 6px; letter-spacing: -0.02em; }
+  .updated { color: var(--muted); font-size: 14.5px; margin: 0 0 28px; }
+  h2 { font-size: 20px; margin: 36px 0 10px; letter-spacing: -0.01em; }
+  .card {
+    background: var(--card); border: 1px solid var(--line);
+    border-radius: 14px; padding: 22px 24px; margin: 16px 0;
+  }
+  .summary {
+    background: var(--accent-soft); border: 1px solid #dbe6ff;
+    border-radius: 14px; padding: 22px 24px; margin: 20px 0 30px;
+    font-size: 17px;
+  }
+  .summary strong { color: var(--accent); }
+  ul { padding-left: 20px; margin: 10px 0; }
+  li { margin-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 15px; }
+  th, td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--accent-soft); font-weight: 600; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 44px; padding-top: 22px; border-top: 1px solid var(--line);
+    color: var(--muted); font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Paperlight Reader &middot; Effective 4 December 2026</p>
+
+  <div class="summary">
+    <strong>In short:</strong> Paperlight Reader collects no personal data, creates no account,
+    sets no cookies, and makes <strong>no network requests at all</strong>. Everything it does
+    happens on your own device.
+  </div>
+
+  <h2>1. Data we collect</h2>
+  <div class="card">
+    <p><strong>None.</strong> The extension does not collect, request, store, sell or transmit any personal information.</p>
+    <p>It contains no analytics, no tracking code, no advertising SDKs and no telemetry of any kind.</p>
+  </div>
+
+  <h2>2. Data stored on your device</h2>
+  <div class="card">
+    <p>The extension saves a small set of <strong>preferences</strong> in your browser's local extension storage so that your choices persist between sessions:</p>
+    <table>
+      <tr><th>Stored</th><th>Purpose</th></tr>
+      <tr><td>Reading theme</td><td>Remember whether you prefer Light, Sepia or Dark</td></tr>
+      <tr><td>Text size</td><td>Remember your chosen font size</td></tr>
+      <tr><td>Typeface</td><td>Remember Sans, Serif or Mono</td></tr>
+      <tr><td>Column width</td><td>Remember narrow, normal or wide</td></tr>
+    </table>
+    <p>This data stays inside your browser profile on your device. It is never sent anywhere, is not readable by us, and disappears if you remove the extension or clear your browser's extension storage.</p>
+  </div>
+
+  <h2>3. Article content and reading aloud</h2>
+  <div class="card">
+    <p>When you open reader view, the text of the current page is processed <strong>locally in your browser</strong> to strip away clutter. That text is never uploaded, logged or transmitted.</p>
+    <p>The <strong>Listen</strong> feature uses your browser's built-in speech synthesis to read the article aloud. The audio is generated on your device or by your operating system's local speech engine. We do not receive, store or have access to what is read.</p>
+  </div>
+
+  <h2>4. Network activity</h2>
+  <div class="card">
+    <p>The extension makes <strong>zero network requests</strong>. It does not contact our servers, because there are none. It does not contact analytics endpoints, advertising networks or third-party APIs.</p>
+    <p>The only external resource it uses is an open-source text-extraction library bundled inside the extension package itself — <a href="https://github.com/mozilla/readability">Mozilla's Readability</a> (Apache 2.0). Bundled means it ships with the extension and runs locally; it is not downloaded when you use the feature.</p>
+    <p>Article pages you view in reader mode are, of course, loaded by your browser as part of normal web browsing. That traffic goes directly between your browser and the website you chose to visit, exactly as it would without this extension.</p>
+  </div>
+
+  <h2>5. Permissions</h2>
+  <div class="card">
+    <table>
+      <tr><th>Permission</th><th>Why it is needed</th></tr>
+      <tr><td><code>activeTab</code></td><td>Lets the reader run on the single tab you clicked, only when you ask for it. No background access to your browsing.</td></tr>
+      <tr><td><code>scripting</code></td><td>Injects the reader into that tab on demand. Nothing runs until you open the reader.</td></tr>
+      <tr><td><code>storage</code></td><td>Stores the preferences listed in section 2.</td></tr>
+      <tr><td><code>contextMenus</code></td><td>Adds the “Open in Reader View” item to the right-click menu.</td></tr>
+    </table>
+    <p>The extension requests <strong>no host permissions</strong>, meaning it has no standing ability to read the pages you visit.</p>
+  </div>
+
+  <h2>6. Third parties</h2>
+  <div class="card">
+    <p>We share no data with third parties, because no data is collected. The extension contains no third-party advertising, analytics or marketing components.</p>
+  </div>
+
+  <h2>7. Children</h2>
+  <div class="card">
+    <p>The extension is not directed at children under 13, and we do not knowingly collect personal information from anyone, including children.</p>
+  </div>
+
+  <h2>8. Changes to this policy</h2>
+  <div class="card">
+    <p>If the extension ever begins to handle data differently, this policy will be updated before or at the same time as that change ships, and the effective date above will be revised. Because the current version involves no data handling at all, we expect no material changes.</p>
+  </div>
+
+  <h2>9. Contact</h2>
+  <div class="card">
+    <p>Questions, or a request to understand anything in this policy, can be raised through the project issue tracker:</p>
+    <p><a href="https://github.com/Mishkisss/paperlight-reader/issues">github.com/Mishkisss/paperlight-reader/issues</a></p>
+    <p>You can also remove the extension at any time from your browser's extensions page, which deletes all locally stored preferences with it.</p>
+  </div>
+
+  <footer>
+    This policy applies solely to the Paperlight Reader browser extension. It does not apply to any website you visit.
+    <br><a href="index.html">Back to support page</a>
+  </footer>
+
+</div>
+</body>
+</html>

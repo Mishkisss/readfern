@@ -1,0 +1,41 @@
+{
+  "extName": {
+    "message": "Paperlight Reader"
+  },
+  "extDescription": {
+    "message": "Turn any article into a calm, clutter-free reading view with comfortable themes, adjustable type and read-aloud. Everything is processed on your device."
+  },
+  "actionTitle": {
+    "message": "Open in Reader View"
+  },
+  "ctxOpen": {
+    "message": "Open in Reader View"
+  },
+  "cmdToggle": {
+    "message": "Toggle Reader View"
+  },
+  "listen": {
+    "message": "Listen"
+  },
+  "stop": {
+    "message": "Stop"
+  },
+  "slim": {
+    "message": "Slim"
+  },
+  "wide": {
+    "message": "Wide"
+  },
+  "close": {
+    "message": "Close reader"
+  },
+  "extractFail": {
+    "message": "This page does not contain enough article text to open in reader view."
+  },
+  "unavailable": {
+    "message": "Reader View could not be started on this page."
+  },
+  "minRead": {
+    "message": "min read"
+  }
+}
