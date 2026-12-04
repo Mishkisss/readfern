@@ -1,5 +1,5 @@
 /*
- * Paperlight Reader — content script.
+ * Readfern Reader — content script.
  *
  * Injected on demand by the background worker. It extracts the article with
  * Mozilla's Readability (loaded just before this file) and renders it inside
@@ -17,15 +17,15 @@
   // The background script only injects when it cannot reach a listener, but
   // guard against a double injection anyway. On a repeat injection we simply
   // make sure the reader is open, since that is what the user asked for.
-  if (globalThis.__paperlightContentLoaded) {
-    if (typeof globalThis.__paperlightOpen === 'function') {
-      globalThis.__paperlightOpen();
+  if (globalThis.__ReadfernContentLoaded) {
+    if (typeof globalThis.__ReadfernOpen === 'function') {
+      globalThis.__ReadfernOpen();
     }
     return;
   }
-  globalThis.__paperlightContentLoaded = true;
+  globalThis.__ReadfernContentLoaded = true;
 
-  const HOST_ID = 'paperlight-reader-host';
+  const HOST_ID = 'readfern-host';
   const HIDDEN_CLASS = 'rr-hidden';
 
   const THEMES = {
@@ -101,7 +101,7 @@
       const clone = document.cloneNode(true);
       return new Readability(clone).parse();
     } catch (error) {
-      console.debug('Paperlight: Readability failed', error);
+      console.debug('Readfern: Readability failed', error);
       return null;
     }
   }
@@ -649,10 +649,10 @@
     }
   });
 
-  globalThis.__paperlightOpen = open;
+  globalThis.__ReadfernOpen = open;
 
   // Reaching this point means the user just asked for the reader.
   open().catch((error) => {
-    console.debug('Paperlight: could not open', error);
+    console.debug('Readfern: could not open', error);
   });
 })();

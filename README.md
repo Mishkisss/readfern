@@ -1,4 +1,4 @@
-# Paperlight Reader
+# Readfern Reader
 
 Distraction-free reader mode for the browser. Turns any article into a calm,
 clutter-free reading view — no ads, no sidebars, no pop-ups.
